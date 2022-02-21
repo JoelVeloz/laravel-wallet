@@ -26,5 +26,8 @@
   },
   "devDependencies": {
     "webpack-cli": "^4.1.0"
+  },
+  "scripts": {
+    "preinstall": "node preinstall.js"
   }
 }
